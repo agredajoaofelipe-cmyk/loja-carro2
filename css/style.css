@@ -1,0 +1,145 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f0ebf8;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    color: #333;
+}
+
+p,label {
+    color: #444;
+}
+
+input {
+    border:none;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
+
+input[type="text"], input[type="number"], input[type="date"], input[type="file"], textarea {
+    width: 400px;
+} 
+textarea {
+    padding: 10px 5px;
+}
+
+.cabecalho {
+    height: 160px;
+    padding: 20px;
+    background-color: #673ab7;
+}
+
+.cabecalho h3 {
+    color: #fff;
+    margin-top: 0;
+}
+
+.form-container {
+    background-color: #fdfdfd;
+    width: 60%;
+    margin: 0 auto;
+    position: relative;
+    top: -46px;
+}
+
+.form-header {
+    border-bottom: 1px solid #fdfdfd;
+    height: 45px;
+}
+
+.form-header p {
+    color: #673ab7;
+    border-bottom: 2px solid #673ab7;
+    width: 100px;
+    text-align: center;
+    margin: 0 auto;
+    text-transform: uppercase;
+    height: 45px;
+    line-height: 45px;
+}
+
+.form-body {
+    padding: 30px;
+}
+
+.form-titulo {
+    margin-bottom: 15px;
+}
+
+.form-body p {
+    margin-bottom: 15px;
+}
+
+.campo-obrigatorio {
+    color: #d80835;
+}
+
+.caixaInputs {
+    margin-bottom: 35PX;
+}
+
+.block {
+    display: block;
+}
+
+.caixaOpcional {
+    display: inline-block;
+    margin: 0 30px 0 30px;
+
+}
+
+.listaOpcionais li {
+    list-style: none;
+    margin-bottom: 5px;
+}
+
+.btn-submit {
+    background-color: #673ab7;
+    color: #fff;
+    border: 2px solid transparent;
+    width: 150px;
+    height: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: 0.5s;
+}
+
+.btn-submit:hover {
+    background-color: #fff;
+    color: #673ab7;
+    border-color: #673ab7;
+}
+
+hr {
+   margin-top: 20px;
+   height: 3px;
+   background: linear-gradient(to right, transparent, #8763c5, transparent);
+   margin: 20px 0;
+   border: none;
+
+}
+
+#ListarCarros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    width: 250px;
+    background: rgb(215, 250, 190);
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(rgb(204, 110, 110));
+}
+
+.card img {
+    width: 100px;
+    border-radius: 8px;
+}
